@@ -22,7 +22,7 @@
         web = {
           command = ["npm" "run" "dev" "--" "--port" "$PORT"];
           manager = "web";
-          cwd = "BCMED-LP-ENDOLASER";
+          cwd = "BCMED-LP-Epilação";
         };
       };
     };
@@ -30,7 +30,7 @@
     workspace = {
       # Runs when a workspace is first created
       onCreate = {
-        npm-install = "cd BCMED-LP-ENDOLASER && npm install";
+        npm-install = "cd BCMED-LP-Epilação && npm install";
       };
       # Runs when the workspace is (re)started
       onStart = {
