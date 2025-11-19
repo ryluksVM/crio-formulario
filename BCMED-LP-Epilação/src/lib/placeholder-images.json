@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "acrus-laser-1",
+      "description": "Ácrus Aparelho Laser de Epilação Triple Wave - HTM",
+      "imageUrl": "https://www.bcmed.com.br/upload/produto/imagem/b_crus-aparelho-laser-de-epila-o-triple-wave-diodo-nd-yag-e-alexandrite-htm-2.jpg",
+      "imageHint": "acrus laser htm"
+    },
+    {
+      "id": "hakon-laser-1",
+      "description": "Hakon - Laser 4D de Epilação - Medical San",
+      "imageUrl": "https://www.bcmed.com.br/upload/produto/imagem/b_hakon-laser-4d-de-epila-o-rubi-694nm-alexandrite-755nm-diodo-808nm-e-nd-yag-1064nm-medical-san-1.jpg",
+      "imageHint": "hakon laser medical san"
+    },
+    {
+      "id": "vega-laser-1",
+      "description": "Vega - Aparelho Laser de Alta Potência para Epilação - Ibramed",
+      "imageUrl": "https://www.bcmed.com.br/upload/produto/imagem/b_vega-aparelho-laser-de-alta-pot-ncia-para-epila-o-triple-wave-diodo-nd-yag-e-alexandrite-ibramed-9.jpg",
+      "imageHint": "vega laser ibramed"
+    },
+    {
+      "id": "infinity-one-laser-1",
+      "description": "Infinity One - Laser Four Wave de Epilação - Cromatic",
+      "imageUrl": "https://www.bcmed.com.br/upload/produto/imagem/b_infinity-one-laser-de-epila-o-triple-wave-alexandrite-diodo-e-nd-yag-cromatic.webp",
+      "imageHint": "infinity one cromatic"
+    },
+    {
+      "id": "infinity-duos-laser-1",
+      "description": "Infinity Duos - epilação e remoção de tatuagem - Cromatic",
+      "imageUrl": "https://www.bcmed.com.br/upload/produto/imagem/b_01ef222366e10b8bbda33afa5cf42bec.webp",
+      "imageHint": "infinity duos cromatic"
+    }
+  ]
+}
