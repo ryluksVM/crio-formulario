@@ -1,0 +1,16 @@
+# Don't show directory listings for directories that don't have an index file
+Options -Indexes
+
+# Follow all symbolic links in this directory
+Options +FollowSymLinks
+
+# Set the default handler for requests that don't have a specific handler
+# (this is the key to making Express work with Apache)
+DirectoryIndex disabled
+
+# Tell Apache to use the .htaccess file in this directory and its subdirectories
+RewriteEngine On
+
+# The following rule tells Apache to proxy requests to the Node.js server
+# (running on port 3000)
+RewriteRule ^(.*)$ http://127.0.0.1:3000/$1 [P,L]
